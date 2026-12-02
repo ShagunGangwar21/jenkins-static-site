@@ -112,6 +112,18 @@ echo "Website deployed successfully"
 
 Screenshots of the Jenkins dashboard, successful build, GitHub webhook deliveries, and deployed website will be added here.
 
+### Jenkins Dashboard
+![Jenkins Dashboard](screenshots/jenkins-dashboard.png)
+
+### Successful Build
+![Successful Build](screenshots/build-success.png)
+
+### GitHub Webhook
+![GitHub Webhook](screenshots/github-webhook.png)
+
+### Live Website
+![Live Website](screenshots/live-website.png)
+
 ## ✅ Final Outcome
 
 Successfully implemented an automated CI/CD pipeline in which every GitHub push triggers a Jenkins Freestyle build and deploys the latest static website content to an Nginx web server hosted on AWS EC2.
